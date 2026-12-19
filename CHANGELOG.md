@@ -1,5 +1,20 @@
 # Changelog
 
+## [2.11.0](https://github.com/EschatiaLabs/reevesagents/compare/v2.10.0...v2.11.0) (2026-12-19)
+
+
+### Features
+
+* **cli:** add --json to stop and kill ([#567](https://github.com/EschatiaLabs/reevesagents/issues/567)) ([9666e78](https://github.com/EschatiaLabs/reevesagents/commit/9666e782cb643b509b5dabb206a080cc823088d3))
+* **cli:** add --status and --provider filters to `reevesagents agents` ([#561](https://github.com/EschatiaLabs/reevesagents/issues/561)) ([4d9ab76](https://github.com/EschatiaLabs/reevesagents/commit/4d9ab768ca08810dd49e0392b4d120af2b4c18c5)), closes [#545](https://github.com/EschatiaLabs/reevesagents/issues/545)
+* **web:** check archived tmux terminals before opening them from History ([#568](https://github.com/EschatiaLabs/reevesagents/issues/568)) ([82e57e3](https://github.com/EschatiaLabs/reevesagents/commit/82e57e31eb7e29b7894aaaeb72687862565dbef2))
+
+
+### Bug Fixes
+
+* **cli:** report command failures without a fatal prefix ([#560](https://github.com/EschatiaLabs/reevesagents/issues/560)) ([c8d2f19](https://github.com/EschatiaLabs/reevesagents/commit/c8d2f19baaaaf0c6fe5cfb8b70266b84a0ef0b51))
+* record effort and auth_mode only when supported by provider ([#564](https://github.com/EschatiaLabs/reevesagents/issues/564)) ([c3df992](https://github.com/EschatiaLabs/reevesagents/commit/c3df992d3a66d3681c4149175b4b5152163e8ffa))
+
 ## [2.10.0](https://github.com/EschatiaLabs/reevesagents/compare/v2.9.1...v2.10.0) (2026-12-19)
 
 
